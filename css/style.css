@@ -902,3 +902,138 @@ textarea {
 
 }
 
+/* =================================
+   PAGE 7 — ONE LAST THING
+================================= */
+
+.final-message {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px 30px;
+
+    background-color: #FFFDF9;
+    border: 1px solid #E9DCC9;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 18px rgba(87, 70, 56, 0.06);
+}
+
+.final-heart {
+    margin-bottom: 22px;
+
+    color: #987C62;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    text-align: center;
+}
+
+.final-greeting {
+    margin-bottom: 22px;
+
+    color: #574638;
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+}
+
+.final-message > p:not(.final-greeting) {
+    margin-bottom: 17px;
+
+    color: #806F60;
+    font-size: 14px;
+    line-height: 2;
+    text-align: left;
+}
+
+.final-message .final-closing {
+    margin-top: 25px;
+    color: #574638;
+}
+
+.final-signature {
+    margin-top: 30px;
+    padding-top: 20px;
+
+    color: #987C62;
+    border-top: 1px solid #E9DCC9;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.6;
+    text-align: right;
+}
+
+.final-note {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.final-note span {
+    color: #987C62;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.final-note p {
+    margin-top: 9px;
+
+    color: #806F60;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .final-message {
+        padding: 27px 20px;
+    }
+
+    .final-heart {
+        font-size: 34px;
+    }
+
+    .final-greeting {
+        font-size: 19px;
+    }
+
+    .final-message > p:not(.final-greeting) {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .final-signature {
+        font-size: 21px;
+    }
+
+    .final-note {
+        margin-top: 28px;
+    }
+
+    .final-note span {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .final-note p {
+        font-size: 16px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .final-message {
+        padding: 23px 16px;
+    }
+
+    .final-message > p:not(.final-greeting) {
+        font-size: 12px;
+    }
+
+}
+

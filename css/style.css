@@ -761,3 +761,144 @@ textarea {
     }
 }
 
+/* =================================
+   PAGE 6 — I'LL DO BETTER
+================================= */
+
+.promise-intro {
+    max-width: 620px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.promise-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.promise-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px;
+
+    background: #FFFDF9;
+    border: 1px solid #E9DCC9;
+    border-radius: 14px;
+
+    box-shadow: 0 4px 14px rgba(87, 70, 56, 0.06);
+}
+
+.promise-number {
+    flex-shrink: 0;
+
+    color: #987C62;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+}
+
+.promise-card h2 {
+    margin-bottom: 8px;
+
+    color: #574638;
+    font-family: "Playfair Display", serif;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.promise-card p {
+    color: #806F60;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.promise-closing {
+    margin-top: 35px;
+    padding: 25px 15px;
+
+    text-align: center;
+
+    border-top: 1px solid #E9DCC9;
+    border-bottom: 1px solid #E9DCC9;
+}
+
+.promise-closing p {
+    color: #806F60;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.promise-closing span {
+    display: block;
+    margin-top: 14px;
+
+    color: #987C62;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 21px;
+    font-style: italic;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .promise-intro {
+        margin-bottom: 24px;
+    }
+
+    .promise-list {
+        gap: 13px;
+    }
+
+    .promise-card {
+        gap: 14px;
+        padding: 19px 17px;
+    }
+
+    .promise-number {
+        font-size: 26px;
+    }
+
+    .promise-card h2 {
+        font-size: 17px;
+    }
+
+    .promise-card p {
+        font-size: 12px;
+    }
+
+    .promise-closing {
+        margin-top: 28px;
+        padding: 22px 8px;
+    }
+
+    .promise-closing p {
+        font-size: 13px;
+    }
+
+    .promise-closing span {
+        font-size: 19px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .promise-card {
+        gap: 11px;
+        padding: 16px 13px;
+    }
+
+    .promise-card h2 {
+        font-size: 16px;
+    }
+
+    .promise-card p {
+        font-size: 12px;
+    }
+
+}
+

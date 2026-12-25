@@ -990,6 +990,7 @@ textarea {
 
     .final-message {
         padding: 27px 20px;
+        background-color: #FFFDF9;
     }
 
     .final-heart {
@@ -1029,6 +1030,7 @@ textarea {
 
     .final-message {
         padding: 23px 16px;
+        background-color: #FFFDF9;
     }
 
     .final-message > p:not(.final-greeting) {

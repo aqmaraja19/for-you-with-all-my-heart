@@ -598,17 +598,41 @@ textarea {
     text-align: center;
 }
 
+
+/* MOBILE — STACKED SCRAPBOOK */
+
 @media (max-width: 600px) {
+
     .memory-gallery {
         grid-template-columns: 1fr;
-        gap: 18px;
+        gap: 24px;
+        max-width: 420px;
+        margin: 0 auto;
     }
 
     .memory-photo {
-        padding: 10px 10px 15px;
+        width: 100%;
+        padding: 11px 11px 17px;
     }
 
     .memory-photo img {
+        width: 100%;
         aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .memory-photo figcaption {
+        margin-top: 12px;
+        font-size: 16px;
+    }
+
+    /* Efek scrapbook sedikit miring */
+    .memory-photo:nth-child(odd) {
+        transform: rotate(-1deg);
+    }
+
+    .memory-photo:nth-child(even) {
+        transform: rotate(1deg);
     }
 }
+

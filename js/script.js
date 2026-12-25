@@ -32,4 +32,25 @@ document.addEventListener("DOMContentLoaded", () => {
         observer.observe(element);
     });
 
+
+    // PAGE 5 — OPEN LETTER
+    const openLetterButton = document.getElementById("openLetter");
+    const letterContent = document.getElementById("letterContent");
+    const letterEnvelope = document.getElementById("letterEnvelope");
+
+    if (openLetterButton && letterContent) {
+        openLetterButton.addEventListener("click", () => {
+            letterContent.hidden = false;
+            openLetterButton.setAttribute("aria-expanded", "true");
+            openLetterButton.textContent = "Letter Opened ♡";
+
+            if (letterEnvelope) {
+                letterEnvelope.style.opacity = "0.85";
+            }
+
+            openLetterButton.disabled = true;
+        });
+    }
+
+
 });

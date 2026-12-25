@@ -31,8 +31,6 @@ document.addEventListener("DOMContentLoaded", () => {
     elements.forEach(element => {
         observer.observe(element);
     });
-
-
     // PAGE 5 — OPEN LETTER
     const openLetterButton = document.getElementById("openLetter");
     const letterContent = document.getElementById("letterContent");
@@ -51,6 +49,4 @@ document.addEventListener("DOMContentLoaded", () => {
             openLetterButton.disabled = true;
         });
     }
-
-
 });

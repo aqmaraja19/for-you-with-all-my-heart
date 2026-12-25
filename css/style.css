@@ -552,3 +552,63 @@ textarea {
         transform: none;
     }
 }
+
+/* PAGE 4 — MEMORY GALLERY */
+
+.memory-intro {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.memory-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.memory-photo {
+    min-width: 0;
+    padding: 12px 12px 18px;
+    background: var(--white);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.memory-photo img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.memory-photo figcaption {
+    margin-top: 12px;
+    text-align: center;
+    color: var(--text-muted);
+    font-family: var(--font-decorative);
+    font-size: 17px;
+    font-style: italic;
+}
+
+.memory-closing {
+    max-width: 650px;
+    margin: 38px auto 0;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .memory-gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .memory-photo {
+        padding: 10px 10px 15px;
+    }
+
+    .memory-photo img {
+        aspect-ratio: 4 / 3;
+    }
+}
